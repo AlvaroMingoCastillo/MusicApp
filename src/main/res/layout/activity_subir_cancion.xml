@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/wallpaper3"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textColor="#FFF"
+            android:textColorHint="#FFF"
+            android:hint="Nombre de la canción"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/etCantante"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:textColor="#FFF"
+            android:textColorHint="#FFF"
+            android:layout_marginTop="16dp"
+            android:hint="Nombre del artista"
+            android:inputType="text" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:layout_marginTop="16dp"
+            android:textColor="#FFF"
+            android:textColorHint="#FFF"
+            android:text="Selecciona una playlist"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerPlaylists"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnSeleccionarCancion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar archivo de canción"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/btnSeleccionarImagen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar imagen de portada"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnSubir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subir canción"
+            android:layout_marginTop="24dp" />
+    </LinearLayout>
+</ScrollView>
+

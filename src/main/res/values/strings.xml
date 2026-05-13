@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">SoundShare</string>
+    <string name="iniciar_sesion">Iniciar sesión</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="correo">Correo electrónico</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="song_name">Nombre de la canción</string>
+    <string name="album_cover">Portada del álbum</string>
+    <string name="time_start">0:00</string>
+    <string name="time_end">4:00</string>
+    <string name="rewind">Rebobinar</string>
+    <string name="previous">Anterior</string>
+    <string name="play_pause">Reproducir / Pausar</string>
+    <string name="next">Siguiente</string>
+    <string name="forward">Avanzar</string>
+    <string name="start_time">0:00</string>
+    <string name="end_time">0:00</string>
+    <string name="delete_song">Borrar canción</string>
+</resources>

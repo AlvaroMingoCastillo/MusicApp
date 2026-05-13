@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- diseño de la aplicacion de play, habra que conectarlo con codigo de el activity -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/mainmenu"
+    android:orientation="vertical"
+    android:weightSum="10"
+    tools:context=".MainActivity">
+
+    <!-- Contenedor principal (7 partes del peso total) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="7"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Botón de Playlist -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/imagenplaylist"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginEnd="20dp"
+                android:contentDescription="Playlist Icon"
+                android:src="@drawable/baseline_playlist_play_24" />
+
+            <Button
+                android:id="@+id/btnVerPlaylists"
+                android:layout_width="250dp"
+                android:layout_height="90dp"
+                android:background="@android:color/transparent"
+                android:padding="10dp"
+                android:text="Playlist"
+                android:textAlignment="center"
+                android:textColor="#FFF"
+                android:textSize="30sp"
+                android:textStyle="italic" />
+        </LinearLayout>
+
+        <!-- Botón de Crear Playlist -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/CrearPlaylist"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginEnd="20dp"
+                android:contentDescription="Playlist Icon"
+                android:src="@drawable/baseline_playlist_add_24" />
+
+            <Button
+                android:id="@+id/btnCrearPlaylist"
+                android:layout_width="250dp"
+                android:layout_height="90dp"
+                android:background="@android:color/transparent"
+                android:padding="10dp"
+                android:text="Crear Playlist"
+                android:textAlignment="center"
+                android:textColor="#FFF"
+                android:textSize="30sp"
+                android:textStyle="italic" />
+        </LinearLayout>
+
+        <!-- Botón de Añadir Canción -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/borrarPlaylist"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginEnd="20dp"
+                android:contentDescription="Playlist Icon"
+                android:src="@drawable/baseline_playlist_remove_24" />
+            <Button
+                android:id="@+id/btnBorrarPlaylist"
+                android:layout_width="250dp"
+                android:layout_height="90dp"
+                android:background="@android:color/transparent"
+                android:padding="10dp"
+                android:text="Borrar Playlist"
+                android:textAlignment="center"
+                android:textColor="#FFF"
+                android:textSize="30sp"
+                android:textStyle="italic" />
+        </LinearLayout>
+        <!-- Botón de Añadir Canción -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/subirCancion"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginEnd="20dp"
+                android:contentDescription="Playlist Icon"
+                android:src="@drawable/baseline_music_note_24" />
+            <Button
+                android:id="@+id/btnSubirCancion"
+                android:layout_width="250dp"
+                android:layout_height="90dp"
+                android:background="@android:color/transparent"
+                android:padding="10dp"
+                android:text="Añadir canción"
+                android:textAlignment="center"
+                android:textColor="#FFF"
+                android:textSize="30sp"
+                android:textStyle="italic" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Botón de Cerrar Sesión (3 partes del peso total) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"
+        android:gravity="center"
+        android:paddingBottom="20dp">
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:padding="10dp"
+            android:text="Cerrar sesión"
+            android:textColor="#FFF"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+</LinearLayout>
